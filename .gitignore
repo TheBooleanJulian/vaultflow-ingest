@@ -8,3 +8,5 @@ _logs/
 # Python
 __pycache__/
 *.pyc
+# Google Drive / Windows folder metadata, never commit
+desktop.ini
