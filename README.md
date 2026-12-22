@@ -62,7 +62,9 @@ The original PowerShell version is archived, still working, in [`archive/powersh
 
 ## Screenshots
 
-_Screenshots coming soon — the logo above is the only visual asset in the repo so far._
+Shown with demo paths.
+
+![Main window with paths, file types, copyright, card selection and the output log](docs/screenshots/main-window.png)
 
 ## Quick Start
 
